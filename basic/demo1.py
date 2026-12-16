@@ -90,11 +90,9 @@ print(msg)
 
 
 # Question : Take two number from the user and display their sum
-print("Enter the first number : ")
-num1 = float(input())
+num1 = float(input("Enter the first number : "))
 num3 = int(num1)
-print("Enter the second number : ")
-num2 = int(input())
+num2 = int(input("Enter the second number : "))
 
 print("Sum is ", num3 + num2)
 
