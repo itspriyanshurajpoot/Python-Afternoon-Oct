@@ -47,7 +47,7 @@ student_details = {
     "name" : "Rishi",
     "age" : 20,
     "class" : 12,
-    "courses" : ["SQL", "Python", "Excel"]
+    (1, 2) : ["SQL", "Python", "Excel"]
 } #
 
 
