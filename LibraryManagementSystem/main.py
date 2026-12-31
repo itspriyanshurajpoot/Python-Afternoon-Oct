@@ -1,0 +1,40 @@
+from Book import *
+
+book1 = Book("Python", 200, "John", 5)
+book2 = Book("Java", 300, "Doe", 3)
+book3 = Book("C++", 150, "Smith", 2)
+book4 = Book("JavaScript", 250, "Jane", 4)
+book5 = Book("Ruby", 180, "Alice", 1)
+book6 = Book("C#", 220, "Bob", 6)
+book7 = Book("PHP", 190, "Charlie", 2)
+book8 = Book("Swift", 280, "David", 3)
+book9 = Book("Kotlin", 210, "Eve", 5)
+book10 = Book("Go", 230, "Frank", 4)
+
+library = Library()
+library.add_book(book1)
+library.add_book(book2)
+library.add_book(book3)
+library.add_book(book4)
+library.add_book(book5)
+library.add_book(book6)
+library.add_book(book7)
+library.add_book(book8)
+library.add_book(book9)
+library.add_book(book10)
+
+# library.displayBook()
+# library.search_book('C+++')
+std1 = Student("Rishi", 22, 101)
+title = input("Enter the title ")
+library.search_book(title)
+std1.borrow(book3, library)
+library.search_book(title)
+
+
+print("=============================")
+library.search_book('JavaScript')
+std1.borrow(book4, library)
+library.search_book('JavaScript')
+
+std1.borrow(book5, library)
